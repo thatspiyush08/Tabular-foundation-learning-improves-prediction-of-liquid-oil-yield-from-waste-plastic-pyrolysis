@@ -1,0 +1,9 @@
+group,mean,std
+Catalyst,0.003,0.002
+Feed rate,0.081,0.022
+Heating rate,0.084,0.025
+Feed amount,0.085,0.016
+Reactor type,0.095,0.024
+Particle size,0.188,0.021
+Polymer composition,0.304,0.052
+Temperature,0.577,0.077
